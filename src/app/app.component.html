@@ -1,0 +1,31 @@
+<nav class="web-navbar" *ngIf="!isAuthPage">
+  <div class="nav-content">
+    <div class="logo" (click)="goToHome()">
+      <i class="fa-solid fa-utensils"></i>
+      <span>FoodOrder</span>
+    </div>
+    <div class="nav-links">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Home</a>
+      <a href="#">Categories</a>
+      <a href="#">Favorites</a>
+      <a href="#">Orders</a>
+    </div>
+    <div class="nav-actions">
+      <div class="search-mini">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Search..." [(ngModel)] ="searchText">
+      </div>
+      <div class="cart-btn">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span class="badge">2</span>
+      </div>
+      <div class="user-profile" (click)="goToLogin()">
+        <img src="https://ui-avatars.com/api/?name=User&background=FF8B38&color=fff" alt="User">
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main class="main-wrapper">
+  <router-outlet></router-outlet>
+</main>

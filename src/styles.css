@@ -1,0 +1,55 @@
+:root {
+  --primary: #ff8b38;
+  --primary-light: #fff1e6;
+  --bg-color: #f9fafb;
+  --card-bg: #ffffff;
+  --text-main: #2d2d2d;
+  --text-muted: #8e8e8e;
+  --accent-red: #ff5252;
+  --accent-green: #4caf50;
+  --shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  --border-radius: 20px;
+  --max-width: 1200px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Outfit", sans-serif;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  min-height: 100vh;
+}
+
+.main-wrapper {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.app-screen {
+  width: 100%;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}

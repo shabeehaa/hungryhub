@@ -1,0 +1,156 @@
+<div class="dashboard-container">
+    <!-- Hero Banner Section -->
+    <section class="hero-banner">
+        <div class="hero-content">
+            <h1>Fresh Food Delivered <br>To Your <span>Doorstep</span></h1>
+            <p>Order from the best local markets and restaurants with just one click.</p>
+            <div class="hero-actions">
+                <button class="primary-btn">Shop Now</button>
+                <div class="rating-badge">
+                    <div class="avatars">
+                        <img src="https://ui-avatars.com/api/?name=A&background=random" alt="1">
+                        <img src="https://ui-avatars.com/api/?name=B&background=random" alt="2">
+                        <img src="https://ui-avatars.com/api/?name=C&background=random" alt="3">
+                    </div>
+                    <span>500k+ Happy Customers</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="assets/fruits.png" alt="Hero Fruits">
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section">
+        <div class="section-header">
+            <h2>Explore Categories</h2>
+            <button class="scroll-btn"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+        <div class="categories-list">
+            <div class="cat-card active">
+                <div class="cat-icon fruit"><img src="assets/fruits.png" alt="Fruits"></div>
+                <span>Fruits</span>
+            </div>
+            <div class="cat-card">
+                <div class="cat-icon meat"><img src="assets/meats.png" alt="Meats"></div>
+                <span>Meats</span>
+            </div>
+            <div class="cat-card">
+                <div class="cat-icon juice"><img src="assets/juice.png" alt="Juice"></div>
+                <span>Juices</span>
+            </div>
+            <div class="cat-card">
+                <div class="cat-icon vegetable"><img src="https://ui-avatars.com/api/?name=V&background=EBFAEF&color=2E7D32" alt="Veg"></div>
+                <span>Vegetables</span>
+            </div>
+            <div class="cat-card">
+                <div class="cat-icon bakery"><img src="https://ui-avatars.com/api/?name=B&background=FFF7E6&color=D48008" alt="Bakery"></div>
+                <span>Bakery</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-section">
+        <div class="section-header">
+            <h2>Top Rated Products</h2>
+            <div class="filters">
+                <button class="filter-chip active">All</button>
+                <button class="filter-chip">Fruits</button>
+                <button class="filter-chip">Vegetables</button>
+                <button class="filter-chip">Meat</button>
+            </div>
+        </div>
+        
+        <div class="products-web-grid">
+            <div class="product-card" (click)="openProduct('Avocado')">
+                <div class="favorite-btn"><i class="fa-regular fa-heart"></i></div>
+                <div class="product-image">
+                    <img src="assets/avocado.png" alt="Avocado">
+                </div>
+                <div class="product-info">
+                    <div class="tag">Fresh</div>
+                    <h3>Avocado</h3>
+                    <div class="stats">
+                        <span class="weight">1kg</span>
+                        <span class="rating"><i class="fa-solid fa-star"></i> 4.8</span>
+                    </div>
+                    <div class="price-row">
+                        <div class="price-data">
+                            <span class="price">$10.00</span>
+                            <span class="discount">30% OFF</span>
+                        </div>
+                        <button class="add-btn"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" (click)="openProduct('Orange')">
+                <div class="favorite-btn active"><i class="fa-solid fa-heart"></i></div>
+                <div class="product-image">
+                    <img src="assets/orange.png" alt="Orange">
+                </div>
+                <div class="product-info">
+                    <div class="tag">Popular</div>
+                    <h3>Orange</h3>
+                    <div class="stats">
+                        <span class="weight">1kg</span>
+                        <span class="rating"><i class="fa-solid fa-star"></i> 4.5</span>
+                    </div>
+                    <div class="price-row">
+                        <div class="price-data">
+                            <span class="price">$12.00</span>
+                            <span class="discount">15% OFF</span>
+                        </div>
+                        <button class="add-btn"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" (click)="openProduct('Pomegranate')">
+                <div class="favorite-btn"><i class="fa-regular fa-heart"></i></div>
+                <div class="product-image">
+                    <img src="assets/pomegranate.png" alt="Pomegranate">
+                </div>
+                <div class="product-info">
+                    <div class="tag">New</div>
+                    <h3>Pomegranate</h3>
+                    <div class="stats">
+                        <span class="weight">1kg</span>
+                        <span class="rating"><i class="fa-solid fa-star"></i> 4.2</span>
+                    </div>
+                    <div class="price-row">
+                        <div class="price-data">
+                            <span class="price">$8.00</span>
+                            <span class="discount">10% OFF</span>
+                        </div>
+                        <button class="add-btn"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" (click)="openProduct('Peach')">
+                <div class="favorite-btn active"><i class="fa-solid fa-heart"></i></div>
+                <div class="product-image">
+                    <img src="assets/peach.png" alt="Peach">
+                </div>
+                <div class="product-info">
+                    <div class="tag">Organic</div>
+                    <h3>Peach</h3>
+                    <div class="stats">
+                        <span class="weight">1kg</span>
+                        <span class="rating"><i class="fa-solid fa-star"></i> 4.9</span>
+                    </div>
+                    <div class="price-row">
+                        <div class="price-data">
+                            <span class="price">$15.00</span>
+                            <span class="discount">20% OFF</span>
+                        </div>
+                        <button class="add-btn"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>

@@ -1,0 +1,118 @@
+<div class="detail-page-container">
+    <div class="breadcrumb">
+        <span (click)="goBack()">Home</span> / <span>Product Detail</span> / <b>{{ name }}</b>
+    </div>
+
+    <div class="product-split-view">
+        <!-- Left: Image Gallery -->
+        <div class="gallery-section">
+            <div class="main-img-card">
+                <img [src]="img" [alt]="name">
+            </div>
+            <div class="thumbnails">
+                <div class="thumb active"><img [src]="img" alt="1"></div>
+                <div class="thumb"><img [src]="img" alt="2"></div>
+                <div class="thumb"><img [src]="img" alt="3"></div>
+            </div>
+        </div>
+
+        <!-- Right: Content -->
+        <div class="info-section">
+            <div class="info-header">
+                <div class="badges">
+                    <span class="stock-tag">In Stock</span>
+                    <span class="delivery-tag">Free Delivery</span>
+                </div>
+                <div class="action-btns">
+                    <button class="icon-btn"><i class="fa-solid fa-share-nodes"></i></button>
+                    <button class="icon-btn fav-active"><i class="fa-solid fa-heart"></i></button>
+                </div>
+            </div>
+
+            <h1 class="product-title">{{ name }}</h1>
+            
+            <div class="rating-row">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+                <span class="review-count">(128 customer reviews)</span>
+            </div>
+
+            <div class="price-box">
+                <div class="prices">
+                    <span class="current">{{ price }}</span>
+                    <span class="old">$35.00</span>
+                </div>
+                <span class="save-tag">SAVE 40%</span>
+            </div>
+
+            <p class="description">
+                Experience the finest quality {{ name }} sourced directly from organic farms. 
+                Perfect for your daily nutritional needs, packed with vitamins and minerals 
+                to keep you healthy and energized throughout the day.
+            </p>
+
+            <div class="selectors">
+                <div class="selector-item">
+                    <label>Weight</label>
+                    <select>
+                        <option>1.0 kg</option>
+                        <option>2.0 kg</option>
+                        <option>5.0 kg</option>
+                    </select>
+                </div>
+                <div class="selector-item">
+                    <label>Quantity</label>
+                    <div class="quantity-input">
+                        <button class="q-btn">-</button>
+                        <span>2</span>
+                        <button class="q-btn">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-actions">
+                <button class="add-to-cart">Add to Cart</button>
+                <button class="buy-now">Buy Now</button>
+            </div>
+
+            <div class="feature-list">
+                <div class="feature-item">
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <div>
+                        <strong>Fast Delivery</strong>
+                        <span>Delivery within 30-45 mins</span>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <div>
+                        <strong>100% Organic</strong>
+                        <span>Freshness guaranteed or money back</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Related Products or Tabs -->
+    <div class="details-tabs">
+        <div class="tab-headers">
+            <span class="tab active">Description</span>
+            <span class="tab">Reviews (128)</span>
+            <span class="tab">Nutrition Info</span>
+        </div>
+        <div class="tab-pane">
+            <p>
+                Our organic {{ name }} is hand-picked at the peak of ripeness to ensure maximum flavor and nutrition. 
+                Each batch is tested for quality and contains no harmful pesticides or chemicals.
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+            </p>
+        </div>
+    </div>
+</div>
